@@ -1,19 +1,14 @@
-
 import 'package:flutter/material.dart';
 
-void main()
+void main() {
+  runApp(const AgApp());
+}
 
-{
+class AgApp extends StatelessWidget {
+  const AgApp({super.key});
 
-  runApp(MaterialApp(
-
-    home: Scaffold(
-
-      appBar: AppBar(title: Text('Hello Flutter')),
-
-      body: Center(child: Text('Welcome to Flutter!')),
-
-    ),
-
-  ));
+  @override
+  Widget build(BuildContext context) {
+    return const Placeholder();
+  }
 }
